@@ -1,2 +1,2 @@
 streamlit
-torch
+google-genai
