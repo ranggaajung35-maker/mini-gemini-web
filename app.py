@@ -13,7 +13,7 @@ st.write("Website AI ini tersambung langsung dengan otak Google Gemini asli. Tan
 # 2. KONFIGURASI API KEY (KUNCI AKSES)
 # ==========================================
 # Taruh API Key panjang milikmu di dalam tanda kutip di bawah ini!
-GEMINI_API_KEY = "AQAb8RN6If-pfalI6gtM0YflAjtCAg_9HasfsgqVRvfmaadpcAkQ"
+GEMINI_API_KEY = "AQ.Ab8RN6IIHAmRUFkOJleewa17t3sUC75tQXqqetyKeq219EqTsQ"
 
 # Inisialisasi Client Gemini
 try:
